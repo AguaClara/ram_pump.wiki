@@ -1,3 +1,7 @@
+* Spring 2019
+  - [Spring 2019 Symposium](https://docs.google.com/presentation/d/19q1i_l3YYJKl5zQqCVidEQOdI2u5rMGSeoI-LPZ3JbM/edit?usp=sharing)
+  - [Spring 2019 Final Presentation](https://docs.google.com/presentation/d/1N_fBzQMZ67eLk3sFCLR7PwzmIJhS_xj7ygy3AQbQ6FY/edit?usp=sharing) and [Video](https://youtu.be/nkcvHy91EzU)
+  - [Spring 2019 Manual](https://github.com/AguaClara/ram_pump/blob/master/Spring%202019/Spring2019RamPump.md)
 * Fall 2018
   - [Fall 2018 Symposium](https://docs.google.com/presentation/d/1kkUcs7g_wLbAmN-qAXh3jTGGbz5E5R1NLtSWhCbWxSs/edit#slide=id.g346a079b2f_0_0)
   - [Fall 2018 Final Presentation](https://docs.google.com/presentation/d/1r69yIvW0CDX9zCbESAs2aCmBXJ_mk2myyEctJBtVcd0/edit#slide=id.g4963127abc_0_28)
