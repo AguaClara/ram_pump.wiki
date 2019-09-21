@@ -5,7 +5,12 @@ The purpose of the Ram Pump team is to design and optimize a properly functionin
 ## Team
 
 ### Research Advisor
-Maile McCann (mm2498@cornell.edu)
+- Srilekha Vangavolu (sv397@cornell.edu)
+
+### Fall 2019 Members:
+- Ching Pang (cp546@cornell.edu)
+- Alycia Storch (ats228@cornell.edu)
+- Payton Hunter (prh64@cornell.edu)
 
 ### Summer 2019 Members:
 - Ching Pang (cp546@cornell.edu)
